@@ -1,8 +1,6 @@
 # omxAutomation
 Tools to operate omxplayer nicely from remote
 
-Stefan Koch <StefanKoch@gmx.org>
-
 Install:
 1. have omxplayer working on Raspberry PI
 
